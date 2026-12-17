@@ -7,23 +7,9 @@ I write C++ and Python: competitive programming, a chess engine, and two product
 Exam prep for Indian Armed Forces aspirants. Official NDA and CDS previous-year papers run as free timed mock tests, with instant scores and detailed analysis. Also includes an entry-eligibility calculator and SSB interview guides.
 
 **Vidyaroll** (code name Haazir) · [vidyaroll.pages.dev](https://vidyaroll.pages.dev)
-
-College attendance that can't be marked by proxy. A student counts as present only if their own phone was in the classroom with the professor's. It's an Android app with a web dashboard for admins and professors, currently in a pilot at a university.
+APK yet to publish coming soon....
 
 Both are closed source.
-
-### DSA
-
-[**DSA-J**](https://github.com/SAURABH-sys-png/DSA-J) holds every problem I've attempted since March 2026, in C++. Nothing gets tidied up afterwards, so wrong answers sit next to accepted ones.
-
-| Platform   | Files |
-|------------|------:|
-| LeetCode   |   324 |
-| Codeforces |   189 |
-| CSES       |    63 |
-| AtCoder    |    30 |
-
-<sub>Counts as of December 2026.</sub>
 
 ### Blunder Engine
 
