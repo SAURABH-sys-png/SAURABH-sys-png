@@ -1,5 +1,3 @@
-I write C++ and Python: competitive programming, a chess engine, and two products with real users.
-
 ### Shipped
 
 **DefenceRoger** · [defenceroger.com](https://www.defenceroger.com)
