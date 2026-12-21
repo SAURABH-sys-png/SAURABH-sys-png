@@ -5,7 +5,10 @@
 Exam prep for Indian Armed Forces aspirants. Official NDA and CDS previous-year papers run as free timed mock tests, with instant scores and detailed analysis. Also includes an entry-eligibility calculator and SSB interview guides.
 
 **Vidyaroll** (code name Haazir) · [vidyaroll.pages.dev](https://vidyaroll.pages.dev)
-APK yet to publish coming soon....
+-Apple Store Link -> https://apps.apple.com/in/app/vidyaroll-college-attendance/id6849298107
+-Google Play Store -> Under review 
+-4 Colleges Signed up for the trials..
+
 
 Both are closed source.
 
