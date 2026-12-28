@@ -1,5 +1,3 @@
-### Shipped
-
 **DefenceRoger** · [defenceroger.com](https://www.defenceroger.com)
 
 Exam prep for Indian Armed Forces aspirants. Official NDA and CDS previous-year papers run as free timed mock tests, with instant scores and detailed analysis. Also includes an entry-eligibility calculator and SSB interview guides.
